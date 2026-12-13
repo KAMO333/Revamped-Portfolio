@@ -1,23 +1,14 @@
-import { Calendar, MapPin, Database, Boxes } from "lucide-react";
+import { Calendar, MapPin } from "lucide-react";
 import {
-  SiHtml5,
-  SiCss,
   SiReact,
   SiNodedotjs,
   SiMongodb,
   SiRedux,
   SiExpress,
-  SiPython,
-  SiOpenjdk,
   SiDocker,
-  SiLinux,
-  SiPostgresql,
   SiJavascript,
   SiTailwindcss,
   SiTypescript,
-  SiGit,
-  SiFirebase,
-  SiTestinglibrary,
 } from "react-icons/si";
 
 export const Experience = () => {
@@ -109,20 +100,6 @@ export const Experience = () => {
           asynchronous cross-service communication using message queues.
         </p>
       ),
-      tech: [
-        { name: "Python", icon: <SiPython color="#3776AB" /> },
-        { name: "Java", icon: <SiOpenjdk color="#007396" /> },
-        { name: "OOP", icon: <Boxes size={22} color="#6366f1" /> },
-        { name: "SQL", icon: <SiPostgresql color="#4169E1" /> },
-        { name: "ORM", icon: <Database size={22} color="#10b981" /> },
-        { name: "TDD", icon: <SiTestinglibrary color="#E33332" /> },
-        { name: "Git", icon: <SiGit color="#F05032" /> },
-        { name: "HTML5", icon: <SiHtml5 color="#E34F26" /> },
-        { name: "CSS3", icon: <SiCss color="#1572B6" /> },
-        { name: "JavaScript", icon: <SiJavascript color="#F7DF1E" /> },
-        { name: "Docker", icon: <SiDocker color="#2496ED" /> },
-        { name: "Linux", icon: <SiLinux color="#FCC624" /> },
-      ],
     },
     {
       school: "Zaio Institute of Technology",
@@ -151,25 +128,6 @@ export const Experience = () => {
           environments.
         </p>
       ),
-      tech: [
-        { name: "HTML5", icon: <SiHtml5 color="#E34F26" /> },
-        { name: "CSS3", icon: <SiCss color="#1572B6" /> },
-        { name: "JavaScript", icon: <SiJavascript color="#F7DF1E" /> },
-        { name: "React", icon: <SiReact color="#61DAFB" /> },
-        { name: "Redux", icon: <SiRedux color="#764ABC" /> },
-        { name: "Node.js", icon: <SiNodedotjs color="#339933" /> },
-        {
-          name: "Express.js",
-          icon: (
-            <span className="text-slate-900 dark:text-white">
-              <SiExpress />
-            </span>
-          ),
-        },
-        { name: "Firebase", icon: <SiFirebase color="#FFCA28" /> },
-        { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
-        { name: "Git", icon: <SiGit color="#F05032" /> },
-      ],
     },
   ];
 
@@ -266,26 +224,7 @@ export const Experience = () => {
                 <p className="text-sky-500 dark:text-sky-400 font-mono text-[9px] mb-3 uppercase tracking-tighter ml-2 md:ml-6">
                   {edu.qualification}
                 </p>
-                <div className="mb-6">{edu.details}</div>
-              </div>
-
-              {/* Education grid fix: 4 columns on mobile, 6 on tablet+ */}
-              <div className="grid grid-cols-4 sm:grid-cols-6 gap-y-6 gap-x-2 mt-6 pt-4 border-t border-black/5 dark:border-white/5 ml-0 md:ml-6">
-                {edu.tech.map((tool) => (
-                  <div
-                    key={tool.name}
-                    className="flex flex-col items-center gap-2 group/icon min-w-[40px]"
-                  >
-                    <div className="h-8 w-8 flex items-center justify-center transition-transform duration-300 group-hover/icon:-translate-y-1">
-                      <span className="text-2xl md:text-3xl opacity-80 group-hover/icon:opacity-100 transition-opacity">
-                        {tool.icon}
-                      </span>
-                    </div>
-                    <span className="text-[9px] font-mono text-slate-500 dark:text-slate-400 group-hover/icon:text-slate-900 dark:group-hover/icon:text-indigo-400 uppercase tracking-tighter text-center">
-                      {tool.name}
-                    </span>
-                  </div>
-                ))}
+                <div>{edu.details}</div>
               </div>
             </div>
           ))}
