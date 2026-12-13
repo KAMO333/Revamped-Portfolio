@@ -42,11 +42,11 @@ export const Hero = () => {
             currently building web systems for government and business. I
             specialize in{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
-              React, TypeScript
+              React, Next.js, Node.js
             </strong>
             , and{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
-              Node.js
+              TypeScript
             </strong>{" "}
             with{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">

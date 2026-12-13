@@ -9,6 +9,7 @@ import {
   SiJavascript,
   SiTailwindcss,
   SiTypescript,
+  SiNextdotjs,
 } from "react-icons/si";
 
 export const Experience = () => {
@@ -23,6 +24,7 @@ export const Experience = () => {
       tech: [
         { name: "TypeScript", icon: <SiTypescript color="#3178C6" /> },
         { name: "React", icon: <SiReact color="#61DAFB" /> },
+        { name: "Next.js", icon: <SiNextdotjs color="#000000q" /> },
         { name: "Tailwind CSS", icon: <SiTailwindcss color="#06B6D4" /> },
         { name: "Docker", icon: <SiDocker color="#2496ED" /> },
       ],
