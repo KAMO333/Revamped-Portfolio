@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowDown, Check, Copy } from "lucide-react";
+import { Check, Copy } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 export const Hero = () => {
@@ -126,17 +126,6 @@ export const Hero = () => {
             </div>
           </div>
         </div>
-      </div>
-
-      {/* Down arrow now scrolls to the immediate next section (#projects) */}
-      <div className="absolute bottom-5 left-1/2 -translate-x-1/2 text-slate-400 hover:text-sky-500 dark:hover:text-sky-400 transition-colors hidden lg:block">
-        <a
-          href="#projects"
-          aria-label="Scroll to Projects section"
-          className="p-1 inline-block animate-bounce"
-        >
-          <ArrowDown size={18} />
-        </a>
       </div>
     </section>
   );
