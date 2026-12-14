@@ -18,25 +18,59 @@ export const About = () => {
         {/* Narrative Block */}
         <div className="space-y-6 max-w-3xl mx-auto text-left">
           <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
-            I’m a Full Stack Developer specialising in React, Node.js, and
-            TypeScript, with core expertise in Next.js, Jest and Vitest, CI/CD
-            pipelines, and Microsoft Azure. I take full ownership of the
-            end-to-end pipeline, from architecting secure RESTful APIs with
-            Express.js and managing PostgreSQL databases, to containerising with
-            Docker.
+            I’m a Full Stack Software Developer specialising in{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              React, Node.js, TypeScript, Next.js
+            </strong>
+            , and{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              PostgreSQL
+            </strong>
+            , with core expertise in{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Redis, Docker, CI/CD pipelines, Microsoft Azure, Jest
+            </strong>
+            , and{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Vitest
+            </strong>
+            .
           </p>
 
           <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
-            On the backend, I ensure reliable data flow using Supabase and
-            Prisma ORM, alongside NoSQL solutions with MongoDB and Mongoose, and
-            optimize performance with Redis caching.
+            I take full ownership of the end-to-end pipeline, from architecting
+            secure RESTful APIs with{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Express.js
+            </strong>{" "}
+            and managing relational data with{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Prisma ORM
+            </strong>
+            , to containerising and automating deployments. On the data layer, I
+            also bring experience with{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Supabase
+            </strong>{" "}
+            and{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              MongoDB/Mongoose
+            </strong>
+            .
           </p>
 
           <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
             On the client side, I craft responsive, modern frontends that
-            prioritize a seamless user experience. Using Redux, JavaScript, and
-            Tailwind CSS, I build clean, component-driven interfaces that are
-            intuitive and fast.
+            prioritize a seamless user experience. Using{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Redux, JavaScript
+            </strong>
+            , and{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Tailwind CSS
+            </strong>
+            , I build clean, component-driven interfaces that are intuitive and
+            fast.
           </p>
 
           <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
@@ -47,8 +81,9 @@ export const About = () => {
 
           <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
             Currently expanding my cloud architecture capabilities, I have spent
-            the last 2 years building and shipping functional web software and
-            internal tools that solve real business problems for tech start-ups.
+            the last 2 years building and shipping functional web systems and
+            internal tools across tech start-ups, business, and government
+            initiatives.
           </p>
         </div>
       </div>

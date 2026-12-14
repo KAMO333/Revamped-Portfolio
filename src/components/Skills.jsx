@@ -14,10 +14,12 @@ import {
   SiPrisma,
   SiSupabase,
   SiMongodb,
+  SiMongoose,
   SiRedis,
   SiDocker,
   SiJest,
   SiVitest,
+  SiGithubactions,
   SiLinux,
   SiGit,
   SiAnthropic,
@@ -62,10 +64,18 @@ export const Skills = () => {
             </span>
           ),
         },
-        { name: "PostgreSQL", icon: <SiPostgresql color="#4169E1" /> },
-        { name: "Prisma", icon: <SiPrisma color="#0C344B" /> },
+        { name: "PostgreSQL", icon: <SiPostgresql color="#60A5FA" /> },
+        {
+          name: "Prisma",
+          icon: (
+            <span className="text-[#0C344B] dark:text-white">
+              <SiPrisma />
+            </span>
+          ),
+        },
         { name: "Supabase", icon: <SiSupabase color="#31C48D" /> },
         { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
+        { name: "Mongoose", icon: <SiMongoose color="#EF4444" /> },
         { name: "Redis", icon: <SiRedis color="#DC382D" /> },
       ],
     },
@@ -75,8 +85,9 @@ export const Skills = () => {
       icon: <Wrench size={16} className="text-sky-500 shrink-0" />,
       items: [
         { name: "Docker", icon: <SiDocker color="#2496ED" /> },
-        { name: "Azure", icon: <VscAzure color="#0078D4" /> },
-        { name: "Jest", icon: <SiJest color="#C21325" /> },
+        { name: "Azure", icon: <VscAzure color="#38BDF8" /> },
+        { name: "CI/CD", icon: <SiGithubactions color="#2088FF" /> },
+        { name: "Jest", icon: <SiJest color="#E11D48" /> },
         { name: "Vitest", icon: <SiVitest color="#FCC72B" /> },
         { name: "Linux", icon: <SiLinux color="#FCC624" /> },
         { name: "Git", icon: <SiGit color="#F05032" /> },
@@ -127,7 +138,7 @@ export const Skills = () => {
                       className="flex flex-col items-center gap-2 group/icon min-w-[56px]"
                     >
                       <div className="h-11 w-11 flex items-center justify-center rounded-xl bg-white dark:bg-[#030712] border border-black/5 dark:border-white/5 group-hover/icon:border-sky-500/50 group-hover/icon:bg-sky-500/5 transition-all duration-300 shadow-sm group-hover/icon:shadow-[0_0_12px_rgba(56,189,248,0.15)]">
-                        <span className="text-2xl transition-transform duration-300 group-hover/icon:scale-110 opacity-80 group-hover/icon:opacity-100">
+                        <span className="text-2xl transition-transform duration-300 group-hover/icon:scale-110 opacity-95 group-hover/icon:opacity-100">
                           {item.icon}
                         </span>
                       </div>
