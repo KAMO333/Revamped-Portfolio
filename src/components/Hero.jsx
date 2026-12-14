@@ -42,17 +42,20 @@ export const Hero = () => {
             currently building web systems for government and business. I
             specialize in{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
-              React, Next.js, Node.js
+              React, TypeScript, Node.js, Next.js
             </strong>
             , and{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
-              TypeScript
-            </strong>{" "}
-            with{" "}
-            <strong className="font-semibold text-slate-900 dark:text-white">
               PostgreSQL
+            </strong>
+            , with{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Redis
             </strong>{" "}
-            relational databases, robust unit testing, and Docker
+            caching, automated testing, and{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Docker
+            </strong>{" "}
             containerization.
           </p>
 
