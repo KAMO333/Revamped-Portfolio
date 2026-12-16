@@ -10,6 +10,9 @@ import {
   SiTailwindcss,
   SiTypescript,
   SiNextdotjs,
+  SiGithubactions,
+  SiVitest,
+  SiMongoose,
 } from "react-icons/si";
 
 export const Experience = () => {
@@ -27,6 +30,8 @@ export const Experience = () => {
         { name: "Next.js", icon: <SiNextdotjs color="#000000q" /> },
         { name: "Tailwind CSS", icon: <SiTailwindcss color="#06B6D4" /> },
         { name: "Docker", icon: <SiDocker color="#2496ED" /> },
+        { name: "CI/CD", icon: <SiGithubactions color="#2088FF" /> },
+        { name: "Vitest", icon: <SiVitest color="#FCC72B" /> },
       ],
     },
     {
@@ -50,6 +55,7 @@ export const Experience = () => {
         },
 
         { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
+        { name: "Mongoose", icon: <SiMongoose color="#EF4444" /> },
       ],
     },
     {
@@ -73,6 +79,7 @@ export const Experience = () => {
           ),
         },
         { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
+        { name: "Mongoose", icon: <SiMongoose color="#EF4444" /> },
       ],
     },
   ];
@@ -161,13 +168,13 @@ export const Experience = () => {
                     {exp.company}
                   </p>
                 </div>
-                <div className="flex flex-wrap gap-2 text-green-600 dark:text-green-400 font-mono text-[8px] md:text-[9px] uppercase tracking-widest">
-                  <span className="flex items-center gap-2 bg-green-500/5 px-2 py-1 border border-green-500/10 whitespace-nowrap">
-                    <Calendar size={10} /> {exp.period}
+                <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-mono text-slate-600 dark:text-slate-400">
+                  <span className="flex items-center gap-1.5 whitespace-nowrap">
+                    <Calendar size={13} /> {exp.period}
                   </span>
                   {exp.location && (
-                    <span className="flex items-center gap-2 bg-green-500/5 px-2 py-1 border border-green-500/10 whitespace-nowrap">
-                      <MapPin size={10} /> {exp.location}
+                    <span className="flex items-center gap-1.5 whitespace-nowrap">
+                      <MapPin size={13} /> {exp.location}
                     </span>
                   )}
                 </div>
@@ -219,7 +226,7 @@ export const Experience = () => {
                       {edu.school}
                     </h3>
                   </div>
-                  <span className="text-green-600 dark:text-green-400 font-mono text-[8px] uppercase bg-green-500/5 px-2 py-1 border border-green-500/10">
+                  <span className="text-xs font-mono text-slate-600 dark:text-slate-400 whitespace-nowrap">
                     {edu.period}
                   </span>
                 </div>

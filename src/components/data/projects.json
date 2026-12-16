@@ -22,7 +22,8 @@
       "Stripe",
       "Redis",
       "Jest",
-      "Docker"
+      "Docker",
+      "CI/CD"
     ],
     "demo": "https://mern-e-commerce-e8hp.onrender.com/",
     "source": "https://github.com/KAMO333/mern-e-commerce"
@@ -40,7 +41,8 @@
       "Express.js",
       "MongoDB",
       "Jest",
-      "Docker"
+      "Docker",
+      "CI/CD"
     ],
     "demo": "https://advanced-auth-system-uwj9.onrender.com/",
     "source": "https://github.com/KAMO333/mern-advanced-auth"
@@ -75,7 +77,8 @@
       "PostgreSQL",
       "Prisma",
       "Jest",
-      "Docker"
+      "Docker",
+      "CI/CD"
     ],
     "demo": "https://graphql-expenses-app-w0jd.onrender.com/login",
     "source": "https://github.com/KAMO333/GraphQL-expenses-app"

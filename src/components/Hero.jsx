@@ -52,7 +52,11 @@ export const Hero = () => {
             <strong className="font-semibold text-slate-900 dark:text-white">
               Redis
             </strong>{" "}
-            caching, automated testing, and{" "}
+            caching, automated testing with{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Jest
+            </strong>{" "}
+            , and{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
               Docker
             </strong>{" "}

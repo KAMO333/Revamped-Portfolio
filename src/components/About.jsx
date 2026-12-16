@@ -16,9 +16,10 @@ export const About = () => {
         </div>
 
         {/* Narrative Block */}
+        {/* Narrative Block */}
         <div className="space-y-6 max-w-3xl mx-auto text-left">
           <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
-            I’m a Full Stack Software Developer specialising in{" "}
+            I’m a Full Stack Developer specialising in{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
               React, Node.js, TypeScript, Next.js
             </strong>
@@ -26,9 +27,9 @@ export const About = () => {
             <strong className="font-semibold text-slate-900 dark:text-white">
               PostgreSQL
             </strong>
-            , with core expertise in{" "}
+            , with expertise in{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
-              Redis, Docker, CI/CD pipelines, Microsoft Azure, Jest
+              Redis, Docker, CI/CD pipelines (GitHub Actions), Jest
             </strong>
             , and{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
@@ -60,30 +61,32 @@ export const About = () => {
           </p>
 
           <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
-            On the client side, I craft responsive, modern frontends that
-            prioritize a seamless user experience. Using{" "}
+            On the client side, I use{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
               Redux, JavaScript
             </strong>
             , and{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
               Tailwind CSS
+            </strong>{" "}
+            to build responsive, component-driven interfaces focused on
+            performance and usability.
+          </p>
+
+          <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
+            To maintain high engineering standards, I enforce unit, integration,
+            and end-to-end testing protocols that keep production releases
+            reliable.
+          </p>
+
+          <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
+            Currently expanding my cloud architecture capabilities with{" "}
+            <strong className="font-semibold text-slate-900 dark:text-white">
+              Microsoft Azure
             </strong>
-            , I build clean, component-driven interfaces that are intuitive and
-            fast.
-          </p>
-
-          <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
-            I believe in shipping stable code with absolute confidence. To
-            maintain high engineering standards, I enforce rigorous testing
-            protocols and automate delivery to guarantee seamless deployments.
-          </p>
-
-          <p className="text-slate-600 dark:text-slate-300 text-sm md:text-base leading-relaxed font-light text-pretty">
-            Currently expanding my cloud architecture capabilities, I have spent
-            the last 2 years building and shipping functional web systems and
-            internal tools across tech start-ups, business, and government
-            initiatives.
+            , I have spent the last 2 years building and shipping functional web
+            software and internal tools across tech start-ups, business, and
+            government initiatives.
           </p>
         </div>
       </div>
