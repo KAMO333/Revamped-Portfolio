@@ -23,6 +23,7 @@ import {
   SiSupabase,
   SiPrisma,
   SiNextdotjs,
+  SiMongoose,
 } from "react-icons/si";
 
 const iconMap = {
@@ -40,6 +41,7 @@ const iconMap = {
     </span>
   ),
   MongoDB: <SiMongodb color="#47A248" />,
+  Mongoose: <SiMongoose color="#EF4444" />,
   TypeScript: <SiTypescript color="#3178C6" />,
   Docker: <SiDocker color="#2496ED" />,
   Jest: <SiJest color="#C21325" />,
