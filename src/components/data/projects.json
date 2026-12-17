@@ -1,5 +1,15 @@
 [
   {
+    "title": "hype-cli",
+    "imageSrc": "projects/hype-cli.png",
+    "description": "A published Node.js CLI that captures Git diffs, terminal output, and Playwright browser diagnostics, redacts sensitive tokens, maps runtime errors back to local source files, and drafts technical build-in-public summaries using Gemini AI.",
+    "skills": ["Node.js", "JavaScript", "Playwright", "Gemini AI"],
+    "demo": "https://www.npmjs.com/package/@kamo333/hype-cli",
+    "demoLabel": "Live Package",
+    "source": "https://github.com/KAMO333/hype-cli"
+  },
+
+  {
     "title": "OCCI Network Cabling",
     "imageSrc": "projects/occi.png",
     "description": "A professional business website for an ICT infrastructure firm featuring an automated lead capture system with dual WhatsApp and email notifications to instantly route client inquiries.",

@@ -55,7 +55,7 @@ export const Hero = () => {
             caching, automated testing with{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
               Jest
-            </strong>{" "}
+            </strong>
             , and{" "}
             <strong className="font-semibold text-slate-900 dark:text-white">
               Docker

@@ -24,6 +24,8 @@ import {
   SiPrisma,
   SiNextdotjs,
   SiMongoose,
+  // SiPlaywright,
+  SiGooglegemini,
 } from "react-icons/si";
 
 const iconMap = {
@@ -62,6 +64,16 @@ const iconMap = {
   "GitHub Actions": <SiGithubactions color="#2088FF" />,
   Supabase: <SiSupabase color="#31C48D" />,
   Prisma: <SiPrisma color="#0C344B" />,
+
+  Playwright: (
+    <img
+      src="/assets/icons/playwright.svg"
+      alt="Playwright"
+      className="w-9 h-9 md:w-10 md:h-10 object-contain scale-110"
+    />
+  ),
+
+  "Gemini AI": <SiGooglegemini color="#8E75B2" />,
 };
 
 export const Projects = () => {
@@ -139,7 +151,8 @@ export const Projects = () => {
                     rel="noopener noreferrer"
                     className="w-full sm:flex-1 flex items-center justify-center gap-2 py-3 bg-sky-500 text-white font-black text-xs uppercase tracking-widest hover:bg-white hover:text-black transition-all"
                   >
-                    <ExternalLink size={14} /> Live Site
+                    <ExternalLink size={14} />{" "}
+                    {project.demoLabel || "Live Site"}
                   </a>
                 </div>
               </div>
